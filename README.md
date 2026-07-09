@@ -139,7 +139,6 @@ The project showcases the integration of **Artificial Intelligence**, **Computer
 
 ---
 
-> **Part 2** covers the project structure, folder explanations, setup instructions, environment configuration, and how to run the complete system locally.
 > # 📂 Project Structure
 
 ```text
@@ -671,7 +670,7 @@ Building modern web applications with a focus on scalable architecture, intuitiv
 https://github.com/Rishabh-749
 
 💼 LinkedIn  
-*(Add your LinkedIn profile here)*
+*https://www.linkedin.com/in/rishabh-jagtap-9971b0312/*
 
 🌐 Portfolio  
 *(Coming Soon)*
