@@ -1,0 +1,219 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Women's Health & Yoga App - Multi-Theme Design System */
+
+@layer base {
+  /* ============ PREMIUM THEME (Gold & Warm) ============ */
+  :root,
+  .theme-premium {
+    --background: 30 30% 98%;
+    --foreground: 30 15% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 30 15% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 15% 12%;
+
+    /* Primary - Rich Gold */
+    --primary: 38 75% 55%;
+    --primary-foreground: 30 15% 12%;
+    --primary-soft: 38 50% 90%;
+
+    /* Secondary - Warm Blush */
+    --secondary: 15 45% 88%;
+    --secondary-foreground: 30 15% 12%;
+
+    /* Accent - Deep Rose */
+    --accent: 350 50% 75%;
+    --accent-foreground: 30 15% 12%;
+
+    --muted: 30 20% 94%;
+    --muted-foreground: 30 10% 45%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 25% 88%;
+    --input: 30 20% 96%;
+    --ring: 38 75% 55%;
+
+    --radius: 1rem;
+
+    /* Premium gradients */
+    --gradient-wellness: linear-gradient(135deg, hsl(38 50% 92%) 0%, hsl(30 40% 95%) 50%, hsl(350 40% 95%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(38 75% 50%) 0%, hsl(30 60% 45%) 50%, hsl(25 70% 40%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(38 30% 98%) 100%);
+    
+    --shadow-gentle: 0 4px 24px hsl(38 60% 40% / 0.12);
+    --shadow-card: 0 2px 16px hsl(38 40% 30% / 0.08);
+    --shadow-button: 0 4px 12px hsl(38 75% 45% / 0.25);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 30 20% 98%;
+    --sidebar-foreground: 30 10% 26%;
+    --sidebar-primary: 38 75% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 30 15% 95%;
+    --sidebar-accent-foreground: 30 15% 12%;
+    --sidebar-border: 30 20% 90%;
+    --sidebar-ring: 38 75% 55%;
+  }
+
+  /* ============ ROYAL THEME (Purple & Deep) ============ */
+  .theme-royal {
+    --background: 270 20% 98%;
+    --foreground: 270 25% 12%;
+
+    --card: 270 15% 100%;
+    --card-foreground: 270 25% 12%;
+
+    --popover: 270 15% 100%;
+    --popover-foreground: 270 25% 12%;
+
+    /* Primary - Royal Purple */
+    --primary: 270 60% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-soft: 270 40% 92%;
+
+    /* Secondary - Soft Lavender */
+    --secondary: 280 30% 90%;
+    --secondary-foreground: 270 25% 12%;
+
+    /* Accent - Deep Magenta */
+    --accent: 300 50% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --muted: 270 15% 94%;
+    --muted-foreground: 270 10% 45%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 270 20% 88%;
+    --input: 270 15% 96%;
+    --ring: 270 60% 50%;
+
+    --gradient-wellness: linear-gradient(135deg, hsl(270 40% 96%) 0%, hsl(280 35% 95%) 50%, hsl(300 30% 95%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(270 60% 45%) 0%, hsl(280 55% 40%) 50%, hsl(300 50% 45%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(270 15% 100%) 0%, hsl(270 25% 98%) 100%);
+    
+    --shadow-gentle: 0 4px 24px hsl(270 50% 40% / 0.12);
+    --shadow-card: 0 2px 16px hsl(270 40% 30% / 0.08);
+    --shadow-button: 0 4px 12px hsl(270 60% 45% / 0.25);
+
+    --sidebar-background: 270 20% 98%;
+    --sidebar-foreground: 270 10% 26%;
+    --sidebar-primary: 270 60% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 15% 95%;
+    --sidebar-accent-foreground: 270 15% 12%;
+    --sidebar-border: 270 15% 90%;
+    --sidebar-ring: 270 60% 50%;
+  }
+
+  /* ============ SERENE THEME (Teal & Calm) ============ */
+  .theme-serene {
+    --background: 170 25% 98%;
+    --foreground: 170 20% 12%;
+
+    --card: 170 15% 100%;
+    --card-foreground: 170 20% 12%;
+
+    --popover: 170 15% 100%;
+    --popover-foreground: 170 20% 12%;
+
+    /* Primary - Serene Teal */
+    --primary: 170 55% 45%;
+    --primary-foreground: 0 0% 100%;
+    --primary-soft: 170 40% 92%;
+
+    /* Secondary - Soft Sage */
+    --secondary: 150 30% 90%;
+    --secondary-foreground: 170 20% 12%;
+
+    /* Accent - Ocean Blue */
+    --accent: 195 60% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --muted: 170 15% 94%;
+    --muted-foreground: 170 10% 45%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 170 20% 88%;
+    --input: 170 15% 96%;
+    --ring: 170 55% 45%;
+
+    --gradient-wellness: linear-gradient(135deg, hsl(170 35% 96%) 0%, hsl(160 30% 95%) 50%, hsl(195 35% 95%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(170 55% 40%) 0%, hsl(180 50% 38%) 50%, hsl(195 55% 42%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(170 15% 100%) 0%, hsl(170 25% 98%) 100%);
+    
+    --shadow-gentle: 0 4px 24px hsl(170 50% 35% / 0.12);
+    --shadow-card: 0 2px 16px hsl(170 40% 25% / 0.08);
+    --shadow-button: 0 4px 12px hsl(170 55% 40% / 0.25);
+
+    --sidebar-background: 170 20% 98%;
+    --sidebar-foreground: 170 10% 26%;
+    --sidebar-primary: 170 55% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 170 15% 95%;
+    --sidebar-accent-foreground: 170 15% 12%;
+    --sidebar-border: 170 15% 90%;
+    --sidebar-ring: 170 55% 45%;
+  }
+
+  /* Dark mode variants */
+  .dark {
+    --background: 30 20% 6%;
+    --foreground: 30 15% 95%;
+
+    --card: 30 15% 10%;
+    --card-foreground: 30 15% 95%;
+
+    --popover: 30 15% 10%;
+    --popover-foreground: 30 15% 95%;
+
+    --primary: 38 70% 55%;
+    --primary-foreground: 30 15% 10%;
+
+    --secondary: 30 20% 18%;
+    --secondary-foreground: 30 15% 95%;
+
+    --muted: 30 15% 18%;
+    --muted-foreground: 30 10% 60%;
+
+    --accent: 350 40% 30%;
+    --accent-foreground: 30 15% 95%;
+
+    --destructive: 0 60% 40%;
+    --destructive-foreground: 30 15% 95%;
+
+    --border: 30 15% 20%;
+    --input: 30 15% 18%;
+    --ring: 38 70% 55%;
+
+    --sidebar-background: 30 15% 8%;
+    --sidebar-foreground: 30 10% 90%;
+    --sidebar-primary: 38 70% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 30 12% 15%;
+    --sidebar-accent-foreground: 30 10% 90%;
+    --sidebar-border: 30 12% 18%;
+    --sidebar-ring: 38 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
